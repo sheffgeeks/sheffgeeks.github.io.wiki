@@ -1,0 +1,7 @@
+This page is a start at a listing of freelancers and skills in and around the Sheffield area.
+
+Feel free to add your details into the table below - if this proves useful it might graduate from a wiki page into a proper website.
+
+| Name | Contact | Skills |
+|------|---------|--------|
+| Glen Mailer | http://stainlessed.co.uk | Web Dev, Frontend, JavaScript, React, DevOps |
