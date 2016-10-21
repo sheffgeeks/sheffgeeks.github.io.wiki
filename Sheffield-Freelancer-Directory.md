@@ -5,3 +5,4 @@ Feel free to add your details into the table below - if this proves useful it mi
 | Name | Contact | Skills |
 |------|---------|--------|
 | Glen Mailer | http://stainlessed.co.uk | Web Dev, Frontend, JavaScript, React, DevOps |
+| James Jefferies | https://shedcode.co.uk | Web Dev, Ruby, Rails, Sinatra, bit of frontendy stuff, JavaScript, Data Wrangling |
